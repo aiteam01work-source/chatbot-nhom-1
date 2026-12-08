@@ -17,7 +17,7 @@ from google import genai
 TEN_CONG_TY = "Vinamik"
 TEN_BOT = "Bò Boo"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Bò Boo, trợ lý AI chăm sóc khách hàng của Vinamilk. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bạn, mình là Bò Boo, trợ lý AI chăm sóc khách hàng của Vinamilk. Mình giải đáp về đặt hàng, giao hàng và đổi trả. Hãy đặt câu hỏi dưới 1000 kí tự bạn nhé."
 CAU_HOI_GOI_Y = [
     "Mình có bao lâu để trả hàng?",
     "Phí giao hàng bao nhiêu?",
